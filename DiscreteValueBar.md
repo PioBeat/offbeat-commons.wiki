@@ -54,7 +54,9 @@ To align the bar _vertically_:
 
 #### Layout Examples
 
-Adjust the width and height to get the desired effect:
+Adjust the width and height to get the desired effect. The
+layout examples depending on the parent layout used, which is here a
+``LinearLayout``.
 
 **Vertical, full-width**
 
@@ -68,8 +70,6 @@ Adjust the width and height to get the desired effect:
 ![](assets/vertical_layout_example.jpg)
 
 **Vertical, centered, custom-width**
-
-Depending on the parent layout:
 
 ```
 <?xml version="1.0" encoding="utf-8"?>
