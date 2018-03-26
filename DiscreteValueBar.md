@@ -111,7 +111,7 @@ Depending on the parent layout:
 </LinearLayout>
 ```
 
-![](assets/Horizontal_centered_fixed_size.png)
+![](assets/Horizontal_centered_fixed_size.jpg)
 
 ### Colors
 
