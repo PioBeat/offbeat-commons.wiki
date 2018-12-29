@@ -16,7 +16,7 @@
     android:text="Hello, World!"
     android:textSize="24sp"
     app:ofpCharacterDelay="200"
-    app:ofpFont="font/OpenSans-Bold.ttf"
+    app:ofpFont="fonts/OpenSans-Bold.ttf"
     app:ofpLoopTypewriter="true" />
 ```
 
