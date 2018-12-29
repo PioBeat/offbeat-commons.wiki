@@ -30,4 +30,4 @@ offbeatTextView.animateText(); // starts the typewriter animation
 offbeatTextView.setFont("fonts/OpenSans-Bold.ttf"); // change the font
 ```
 
-The font must be located in the asset directory of an Android project.
+The font must be located in the *assets* directory of an Android project.
