@@ -1,10 +1,10 @@
 Welcome to the offbeat-commons wiki!
 
-This library for Android is a collection of simple yet useful components.
+This library for Android<sup><small>TM</small></sup> is a collection of simple yet useful components and methods.
 
 **MinSDK:** 16+
 
-**Version:** 0.4.0
+**Version:** 0.5.0
 
 ## Integration
 
@@ -22,12 +22,12 @@ repositories {
 
 Put this in your module ``build.gradle`` file:
 ```
-compile 'net.offbeat-pioneer.android:offbeat-commons:0.4.0'
+compile 'net.offbeat-pioneer.android:offbeat-commons:0.5.0'
 ```
 
 ## Components
 
 - [DiscreteValueBar](https://github.com/PioBeat/offbeat-commons/wiki/DiscreteValueBar)
-- LabeledTextView
+- [LabeledTextView](https://github.com/PioBeat/offbeat-commons/wiki/LabeledTextView)
 - OffbeatButton
-- OffbeatTextView
+- [OffbeatTextView](https://github.com/PioBeat/offbeat-commons/wiki/OffbeatTextView)
